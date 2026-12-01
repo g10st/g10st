@@ -1,0 +1,19 @@
+{
+  "name": "g10st-profile-assets",
+  "private": true,
+  "type": "module",
+  "description": "Builds the SVG and WebP assets used by the g10st profile README.",
+  "scripts": {
+    "svg": "node build-svg.mjs",
+    "capture": "node capture.mjs",
+    "previews": "node compose-previews.mjs",
+    "build": "npm run svg && npm run capture && npm run previews"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "5.3.0",
+    "@fontsource/ibm-plex-sans": "5.3.0",
+    "@fontsource/instrument-serif": "5.3.0",
+    "opentype.js": "1.3.4",
+    "puppeteer-core": "23.11.1"
+  }
+}
